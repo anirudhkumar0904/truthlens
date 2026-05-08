@@ -1,4 +1,4 @@
-# 🔍 TruthLens — RAG Hallucination Detector
+# 🔍 HalluciNet — RAG Hallucination Detector
 
 Upload any PDF, ask questions about it, and every claim in the AI's answer gets **fact-checked against the actual document** — flagged as ✅ Supported, ⚠️ Partial, or ❌ Hallucinated.
 
@@ -8,7 +8,7 @@ Upload any PDF, ask questions about it, and every claim in the AI's answer gets 
 
 ## Why This Exists
 
-Every company using LLMs has a hallucination problem. TruthLens is a working system that catches it — it uploads any PDF, answers questions using RAG, and **verifies every single claim** against the source. Think of it as a fact-checker for AI.
+Every company using LLMs has a hallucination problem. HalluciNet is a working system that catches it — it uploads any PDF, answers questions using RAG, and **verifies every single claim** against the source. Think of it as a fact-checker for AI.
 
 ## Architecture
 
@@ -57,8 +57,8 @@ PDF Upload
 ollama pull llama3.1
 
 # 2. Clone and install
-git clone https://github.com/YOUR_USERNAME/truthlens.git
-cd truthlens
+git clone https://github.com/YOUR_USERNAME/HalluciNet.git
+cd HalluciNet
 pip install -r requirements.txt
 
 # 3. Run
@@ -69,12 +69,12 @@ streamlit run app.py
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/YOUR_USERNAME/truthlens.git
-cd truthlens
+git clone https://github.com/YOUR_USERNAME/HalluciNet.git
+cd HalluciNet
 pip install -r requirements.txt
 
 # 2. Run with OpenAI
-TRUTHLENS_PROVIDER=openai OPENAI_API_KEY=sk-... streamlit run app.py
+HalluciNet_PROVIDER=openai OPENAI_API_KEY=sk-... streamlit run app.py
 ```
 
 The app opens at `http://localhost:8501`. Upload a PDF and start asking questions.
@@ -82,7 +82,7 @@ The app opens at `http://localhost:8501`. Upload a PDF and start asking question
 ## Project Structure
 
 ```
-truthlens/
+HalluciNet/
 ├── app.py                    # Streamlit UI
 ├── pipeline/
 │   ├── __init__.py           # Package exports
